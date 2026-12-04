@@ -26,8 +26,7 @@ It was built by [KeyMSP](mailto:graham@keymsp.com) for the way we work, and now 
   with summaries, and a live menu bar dashboard come built in, with no extensions to hunt for.
 - **AI usage at a glance.** See how much of your Cursor, Claude Code and Grok limits you've used, and your
   pace, right in the menu bar.
-- **Native and light.** A small Swift app, not a web wrapper, with a Low Power mode that keeps it nearly
-  idle.
+- **Native and light.** A small Swift app with a Low Power mode that keeps it nearly idle.
 
 ## What's inside
 
