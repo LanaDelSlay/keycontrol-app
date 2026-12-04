@@ -3,6 +3,15 @@
 <channel>
 <title>KeyControl</title>
 <item>
+<title>KeyControl 1.0.1</title>
+<pubDate>Fri, 04 Dec 2026 14:42:36 GMT</pubDate>
+<sparkle:version>284</sparkle:version>
+<sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<ul><li><b>AI Chat</b>: ChatGPT, Claude, Gemini, Grok, Mistral, DeepSeek, OpenRouter and self-hosted Ollama with your own API keys</li><li><b>Homebrew</b> manager and <b>Port Manager</b></li><li><b>PowerShell</b> in the launcher</li><li><b>Video and Website Downloaders</b></li><li>What's my IP, Kill Process sorted by CPU or memory, and all commands listed in the launcher</li></ul>]]></description>
+<enclosure url="https://github.com/LanaDelSlay/keycontrol-app/releases/download/v1.0.1/KeyControl-1.0.1.zip" type="application/octet-stream" sparkle:edSignature="G6fIlppMjb363Icsnn61KGIjHkUZPohb9EMXn9aGcULbZQ5YYSKLGYo14fgixLX2RrHn5yLl6XpJ2deF2o/vCQ==" length="6909250" />
+</item>
+<item>
 <title>KeyControl 1.0.0</title>
 <pubDate>Fri, 04 Dec 2026 12:33:13 GMT</pubDate>
 <sparkle:version>277</sparkle:version>
