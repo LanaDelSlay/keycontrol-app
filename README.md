@@ -16,7 +16,7 @@ KeyControl is a launcher and menu bar toolkit for macOS. It does what you'd reac
 then keeps going: window management, screenshots, dictation, meeting notes and AI usage tracking are
 all built in. Everything is free. Nothing is locked behind a Pro plan, and you never make an account.
 
-It was built by [KeyMSP](keymsp.com) for the way we work, and now it's free for everyone.
+It was built by [KeyMSP](https://keymsp.com) for the way we work, and now it's free for everyone.
 
 ## Why KeyControl over Raycast
 
