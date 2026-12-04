@@ -32,14 +32,18 @@ It was built by [KeyMSP](https://keymsp.com) for the way we work, and now it's f
 
 | | |
 |---|---|
-| **Launcher** | Apps, System Settings, math, unit/time zone/currency conversion, emoji, translate, color tools, web search, file search, Calendar events by typing |
+| **Launcher** | Apps, System Settings, math, unit/time zone/currency conversion, emoji, translate, color tools, web search, file search, Calendar events by typing, what's my IP (public and local) |
 | **Clipboard history** | Text and images, searchable, paste straight into any app, quick paste slots 1–9; password manager copies are skipped |
 | **Windows** | Halves, corners, center, maximize, move between displays, drag to snap, pin any window on top |
 | **Capture** | Area, window, full screen, timed and scrolling screenshots |
 | **Dictation and meetings** | Dictate into any app; record meetings with transcripts and summaries |
 | **Menu bar dashboard** | CPU, GPU, memory, disk, network, battery, connection quality, weather with radar, world watch, Quick Notes |
-| **System** | Lock screen, sleep display, dark mode, volume, Wi-Fi, empty Trash, kill processes, run Terminal commands, uninstall apps |
+| **System** | Lock screen, sleep display, dark mode, volume, Wi-Fi, empty Trash, kill processes sorted by CPU or memory, run Terminal commands, uninstall apps |
 | **Extras** | Bitwarden, Now Playing, crypto charts, keep awake, audio output switcher, speed test |
+| **Developer tools** | Homebrew manager (search, install, upgrade, services, taps, `brew doctor`, vulnerability scan), Port Manager (see and kill what's listening on a port, from the launcher or menu bar) and PowerShell commands in the launcher |
+| **Downloaders** | Save YouTube, X, Twitch and Instagram videos as MP4 or MP3, and whole websites for offline browsing |
+
+Developer tools and downloaders are optional extensions: turn them on in the Extension Store (type `extensions` in the launcher).
 
 ## Install
 
