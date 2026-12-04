@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>KeyControl</title>
+<item>
+<title>KeyControl 1.0.0</title>
+<pubDate>Fri, 04 Dec 2026 12:33:13 GMT</pubDate>
+<sparkle:version>277</sparkle:version>
+<sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h2>KeyControl 1.0</h2>
+<p>The first public release of KeyControl. It was built by KeyMSP, for the way we work at KeyMSP, and now it's free for everyone: no account, no subscription, no tracking.</p>
+<ul>
+  <li><b>Launcher</b>: apps, settings, math, conversions, emoji, translate, colors and more behind one shortcut</li>
+  <li><b>Clipboard history</b> with quick paste straight into any app</li>
+  <li><b>Window management</b>: halves, corners, center, maximize, move between displays, drag to snap</li>
+  <li><b>Screenshots</b>, including scrolling capture, plus <b>dictation</b> and <b>meeting recording</b> with summaries</li>
+  <li><b>AI usage tracking</b> for Cursor, Claude Code and Grok, with your pace in the menu bar</li>
+  <li><b>Menu bar dashboard</b>: system stats, connection, weather with radar, world watch and Quick Notes</li>
+</ul>
+<p><b>Automatic updates are built in.</b> KeyControl checks for new versions once a day and installs them for you. Every update is signed and verified before it's installed. You can change this in Settings → General → Updates.</p>
+<p>Have an idea for a feature? Email <a href="mailto:graham@keymsp.com">graham@keymsp.com</a>.</p>]]></description>
+<enclosure url="https://github.com/LanaDelSlay/keycontrol-app/releases/download/v1.0.0/KeyControl-1.0.0.zip" type="application/octet-stream" sparkle:edSignature="cNnrDUUBGKWLA3D9jrVq/0i8t8vBq8IsBp+Ys52r2OA36sYt9FZ4w4F2XOk1oIUjjuzmH9FdDTikHpyKVcJNBg==" length="6219221" />
+</item>
+</channel>
+</rss>
