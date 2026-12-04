@@ -39,11 +39,12 @@ It was built by [KeyMSP](https://keymsp.com) for the way we work, and now it's f
 | **Dictation and meetings** | Dictate into any app; record meetings with transcripts and summaries |
 | **Menu bar dashboard** | CPU, GPU, memory, disk, network, battery, connection quality, weather with radar, world watch, Quick Notes |
 | **System** | Lock screen, sleep display, dark mode, volume, Wi-Fi, empty Trash, kill processes sorted by CPU or memory, run Terminal commands, uninstall apps |
+| **AI Chat** | Chat with ChatGPT, Claude, Gemini, Grok, Mistral, DeepSeek, OpenRouter or a self-hosted Ollama from the launcher, using your own API keys (stored in your Keychain) |
 | **Extras** | Bitwarden, Now Playing, crypto charts, keep awake, audio output switcher, speed test |
 | **Developer tools** | Homebrew manager (search, install, upgrade, services, taps, `brew doctor`, vulnerability scan), Port Manager (see and kill what's listening on a port, from the launcher or menu bar) and PowerShell commands in the launcher |
 | **Downloaders** | Save YouTube, X, Twitch and Instagram videos as MP4 or MP3, and whole websites for offline browsing |
 
-Developer tools and downloaders are optional extensions: turn them on in the Extension Store (type `extensions` in the launcher).
+AI Chat, developer tools and downloaders are optional extensions: turn them on in the Extension Store (type `extensions` in the launcher).
 
 ## Install
 
